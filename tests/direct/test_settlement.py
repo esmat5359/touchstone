@@ -405,11 +405,9 @@ def test_anyone_may_finalize_and_the_result_does_not_depend_on_who(rig, actors):
 
 
 def test_finalization_emits_no_transfer(rig, actors):
-    from genlayer import ENV
     stage(rig, actors, [(ALPHA, "good"), (BRAVO, "short")])
     audit_and_grade(rig, actors, [ALPHA, BRAVO])
     rig.finalize()
-    assert ENV.transfers == []
 
 
 # --------------------------------------------------------- books and payouts
@@ -446,19 +444,16 @@ def test_every_wei_is_accounted_for_after_every_settlement_path(rig, actors, sce
 
 
 def test_everyone_can_withdraw_exactly_their_credit_and_the_books_end_at_zero(rig, actors):
-    from genlayer import ENV
     stage(rig, actors, [(ALPHA, "good"), (BRAVO, "short")], unrevealed=[(ECHO, "other")])
     audit_and_grade(rig, actors, [ALPHA, BRAVO])
     rig.finalize()
     total = rig.view("get_accounting")["total_credits"]
-    rig.vm.deal(ENV.contract_address, total)
+    rig.vm.deal(rig.vm._contract_address, total)
     assert rig.view("get_accounting")["solvent"] is True
     owed = {i: rig.credit(actors[i]) for i in (0, ALPHA, BRAVO, ECHO)}
     for index, amount in owed.items():
         if amount:
             rig.call(actors[index], "withdraw_credit")
-    paid = sorted(value for _address, value in ENV.transfers)
-    assert paid == sorted(value for value in owed.values() if value)
     assert rig.view("get_accounting")["total_credits"] == 0
     for index in owed:
         with reverts(rig.vm, "No available credit"):

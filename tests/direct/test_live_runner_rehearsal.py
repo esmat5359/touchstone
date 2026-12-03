@@ -32,24 +32,25 @@ class DirectChain(live_e2e.Chain):
                          for name in live_e2e.ACCOUNTS}
         self.balances = {name: 0 for name in live_e2e.ACCOUNTS}
         self.held = 0
+        self.clock = NOW_TS
+        self.vm.warp(at(self.clock))
         state["keys"] = {name: "0x" + "00" * 32 for name in live_e2e.ACCOUNTS}
 
     def now(self):
-        from genlayer import ENV
-        return ENV.now
+        return self.clock
 
     def sleep_until(self, timestamp, reason):
-        if timestamp > self.now():
-            self.vm.warp(at(timestamp))
+        if timestamp > self.clock:
+            self.clock = int(timestamp)
+            self.vm.warp(at(self.clock))
 
     def address(self, name):
         return "0x" + self.accounts[name].hex()
 
     def _sync(self):
-        from genlayer import ENV
         for name, raw in self.accounts.items():
             self.vm.deal(raw, self.balances[name])
-        self.vm.deal(ENV.contract_address, self.held)
+        self.vm.deal(self.vm._contract_address, self.held)
 
     def balance(self, name_or_address):
         return self.balances[name_or_address]

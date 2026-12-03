@@ -117,13 +117,12 @@ def test_the_info_document_describes_the_deployed_rules(rig):
 
 
 def test_accounting_reports_solvency_when_the_contract_holds_the_funds(rig, actors):
-    from genlayer import ENV
     rig.open()
     assert rig.view("get_accounting")["solvent"] is False  # bounty tracked, nothing held yet
-    rig.vm.deal(ENV.contract_address, BOUNTY)
+    rig.vm.deal(rig.vm._contract_address, BOUNTY)
     accounting = rig.view("get_accounting")
     assert accounting["solvent"] is True and accounting["unallocated_balance"] == 0
-    rig.vm.deal(ENV.contract_address, BOUNTY + 5)
+    rig.vm.deal(rig.vm._contract_address, BOUNTY + 5)
     assert rig.view("get_accounting")["unallocated_balance"] == 5
-    rig.vm.deal(ENV.contract_address, BOUNTY - 3)
+    rig.vm.deal(rig.vm._contract_address, BOUNTY - 3)
     assert rig.view("get_accounting")["balance_shortfall"] == 3
