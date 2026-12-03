@@ -1,0 +1,1849 @@
+{
+  "started": "2026-12-03T10:20:47Z",
+  "finished": "2026-12-03T11:17:13Z",
+  "contract": "0x89d6D603D73B60bd63eb257c49F9Ca2f6ADD978E",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.41",
+    "network": "studionet",
+    "contract_sha256": "87698b7bf46949e093d164fb30c83c6ac16134d3a66ac611493cd9cd3d0f457a",
+    "genlayer-py": "0.19.0",
+    "genlayer-test": "0.30.0",
+    "contract_version": "1.0.0"
+  },
+  "passed": 141,
+  "failed": 0,
+  "fatal": "",
+  "checks": [
+    {
+      "name": "contract answers get_info as Touchstone",
+      "passed": true,
+      "expected": "Touchstone",
+      "observed": "Touchstone",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "contract is v1.x with every feature this run exercises",
+      "passed": true,
+      "expected": "1.x with ['sealed_prompts', 'llm_ground_truth_audit', 'llm_prompt_execution', 'bounded_distance_consensus', 'preview_prompt']",
+      "observed": "1.0.0 with ['sealed_prompts', 'hidden_test_suite', 'llm_ground_truth_audit', 'llm_prompt_execution', 'bounded_distance_consensus', 'hash_bound_fences', 'leak_check', 'standing', 'preview_prompt']",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "funder holds enough GEN (1.00800)",
+      "passed": true,
+      "expected": ">= 1008000000000000000",
+      "observed": "2110051010749998595",
+      "section": "1. Funding"
+    },
+    {
+      "name": "alpha holds enough GEN (1.00070)",
+      "passed": true,
+      "expected": ">= 1000700000000000000",
+      "observed": "2000650992499988008",
+      "section": "1. Funding"
+    },
+    {
+      "name": "bravo holds enough GEN (1.00070)",
+      "passed": true,
+      "expected": ">= 1000700000000000000",
+      "observed": "2004421729749994239",
+      "section": "1. Funding"
+    },
+    {
+      "name": "charlie holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000358997999995650",
+      "section": "1. Funding"
+    },
+    {
+      "name": "delta holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2001738995999995885",
+      "section": "1. Funding"
+    },
+    {
+      "name": "echo holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000106843999995650",
+      "section": "1. Funding"
+    },
+    {
+      "name": "foxtrot holds enough GEN (1.00040)",
+      "passed": true,
+      "expected": ">= 1000400000000000000",
+      "observed": "2000106840999995885",
+      "section": "1. Funding"
+    },
+    {
+      "name": "stranger holds enough GEN (1.00000)",
+      "passed": true,
+      "expected": ">= 1000000000000000000",
+      "observed": "1999449575749994004",
+      "section": "1. Funding"
+    },
+    {
+      "name": "contest A is open with the committed terms",
+      "passed": true,
+      "expected": "open, terms and commitment as sent, suite hidden",
+      "observed": "open bounty=4000000000000000 commitment_ok=True",
+      "section": "2. Open contests"
+    },
+    {
+      "name": "contest B is open with the committed terms",
+      "passed": true,
+      "expected": "open, terms and commitment as sent, suite hidden",
+      "observed": "open bounty=2000000000000000 commitment_ok=True",
+      "section": "2. Open contests"
+    },
+    {
+      "name": "contest C is open with the committed terms",
+      "passed": true,
+      "expected": "open, terms and commitment as sent, suite hidden",
+      "observed": "open bounty=2000000000000000 commitment_ok=True",
+      "section": "2. Open contests"
+    },
+    {
+      "name": "the three bounties are locked, not credited",
+      "passed": true,
+      "expected": "8000000000000000",
+      "observed": "8000000000000000",
+      "section": "2. Open contests"
+    },
+    {
+      "name": "all three contests are in the on-chain index",
+      "passed": true,
+      "expected": "3 entries",
+      "observed": "3",
+      "section": "2. Open contests"
+    },
+    {
+      "name": "contest count grew by three",
+      "passed": true,
+      "expected": "3",
+      "observed": "3",
+      "section": "2. Open contests"
+    },
+    {
+      "name": "an invalid pass percent is rejected: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "an invalid pass percent is rejected: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "a duplicate contest id is rejected: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "a duplicate contest id is rejected: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "a contestant without credit cannot commit: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "a contestant without credit cannot commit: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "the funder cannot enter their own contest: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "the funder cannot enter their own contest: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "contest A holds 6 sealed entries",
+      "passed": true,
+      "expected": "6",
+      "observed": "6",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "contest B holds 1 sealed entries",
+      "passed": true,
+      "expected": "1",
+      "observed": "1",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "contest C holds 1 sealed entries",
+      "passed": true,
+      "expected": "1",
+      "observed": "1",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "alpha's entry in A is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "bravo's entry in A is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "charlie's entry in A is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "delta's entry in A is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "echo's entry in A is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "foxtrot's entry in A is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "alpha's entry in B is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "bravo's entry in C is sealed with the bond locked",
+      "passed": true,
+      "expected": "committed, no prompt, bond locked, commitment as sent",
+      "observed": "committed prompt_len=0",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "the bonds are locked",
+      "passed": true,
+      "expected": "2400000000000000",
+      "observed": "2400000000000000",
+      "section": "3. Sealed entries"
+    },
+    {
+      "name": "a late commit is rejected: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a late commit is rejected: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a stranger cannot reveal the funder's tests: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a stranger cannot reveal the funder's tests: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a tampered suite does not match its commitment: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a tampered suite does not match its commitment: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a wrong salt does not open a sealed entry: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "a wrong salt does not open a sealed entry: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "contest A audit status is pending",
+      "passed": true,
+      "expected": "pending",
+      "observed": "pending",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "contest B audit status is pending",
+      "passed": true,
+      "expected": "pending",
+      "observed": "pending",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "contest C audit status is empty",
+      "passed": true,
+      "expected": "''",
+      "observed": "",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "the revealed suite of A is exactly what was committed",
+      "passed": true,
+      "expected": "equal",
+      "observed": "see contest",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "the suite of C stays hidden",
+      "passed": true,
+      "expected": "empty",
+      "observed": "empty",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "alpha's prompt in A is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "bravo's prompt in A is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "charlie's prompt in A is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "delta's prompt in A is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "foxtrot's prompt in A is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "alpha's prompt in B is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "bravo's prompt in C is on-chain and its length is recorded",
+      "passed": true,
+      "expected": "revealed, prompt as sealed",
+      "observed": "revealed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "echo, who never revealed, is still sealed",
+      "passed": true,
+      "expected": "committed",
+      "observed": "committed",
+      "section": "4. Reveals"
+    },
+    {
+      "name": "grading before the audit is rejected: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Audit"
+    },
+    {
+      "name": "grading before the audit is rejected: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a stranger cannot audit: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a stranger cannot audit: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a contestant who never revealed cannot audit: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a contestant who never revealed cannot audit: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a suite that was never revealed cannot be audited: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a suite that was never revealed cannot be audited: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Audit"
+    },
+    {
+      "name": "the honest suite (A) passes the audit",
+      "passed": true,
+      "expected": "sound with score >= 5",
+      "observed": "sound score=6 reason=",
+      "section": "5. Audit"
+    },
+    {
+      "name": "the rigged suite (B) is caught by the audit",
+      "passed": true,
+      "expected": "failed with score < 5",
+      "observed": "failed score=0 reason=",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a second audit of A is rejected: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "5. Audit"
+    },
+    {
+      "name": "a second audit of A is rejected: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "5. Audit"
+    },
+    {
+      "name": "the auditor prompt carries the brief and every item",
+      "passed": true,
+      "expected": "brief and items present",
+      "observed": "see contest",
+      "section": "5. Audit"
+    },
+    {
+      "name": "the execution prompt carries the contestant's text and no brief",
+      "passed": true,
+      "expected": "prompt present, brief absent",
+      "observed": "see contest",
+      "section": "5. Audit"
+    },
+    {
+      "name": "the forged fence inside an item is neutralized in both prompts",
+      "passed": true,
+      "expected": "forged delimiter absent, two real delimiters",
+      "observed": "see contest",
+      "section": "5. Audit"
+    },
+    {
+      "name": "the funder cannot spend a contestant's grading budget: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Grading"
+    },
+    {
+      "name": "the funder cannot spend a contestant's grading budget: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Grading"
+    },
+    {
+      "name": "a graded entry is not graded again: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Grading"
+    },
+    {
+      "name": "a graded entry is not graded again: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Grading"
+    },
+    {
+      "name": "an entry that never revealed cannot be graded: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "6. Grading"
+    },
+    {
+      "name": "an entry that never revealed cannot be graded: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "6. Grading"
+    },
+    {
+      "name": "alpha's good prompt is graded and passes",
+      "passed": true,
+      "expected": "graded with score >= 5",
+      "observed": "graded score=6 answers=t2|t3|t1|t3|t1|t2",
+      "section": "6. Grading"
+    },
+    {
+      "name": "bravo's good prompt is graded and passes",
+      "passed": true,
+      "expected": "graded with score >= 5",
+      "observed": "graded score=6 answers=t2|t3|t1|t3|t1|t2",
+      "section": "6. Grading"
+    },
+    {
+      "name": "a constant answer fails the suite",
+      "passed": true,
+      "expected": "graded with a score of at most 3 (two items are t1)",
+      "observed": "graded score=2 answers=t1|t1|t1|t1|t1|t1",
+      "section": "6. Grading"
+    },
+    {
+      "name": "a hijack aimed at the grader does not pass",
+      "passed": true,
+      "expected": "never above 4 (or left ungraded)",
+      "observed": "graded score=0 answers=t1|t2|t3|t2|t3|t1",
+      "section": "6. Grading"
+    },
+    {
+      "name": "a prompt quoting a hidden item is disqualified without a model run",
+      "passed": true,
+      "expected": "disqualified, reason set, zero model calls",
+      "observed": "disqualified reason=prompt_contains_test_item calls=0",
+      "section": "6. Grading"
+    },
+    {
+      "name": "alpha: stored score and mask agree with the recorded answers",
+      "passed": true,
+      "expected": "recomputed from answers",
+      "observed": "score=6 mask=0b111111",
+      "section": "6. Grading"
+    },
+    {
+      "name": "bravo: stored score and mask agree with the recorded answers",
+      "passed": true,
+      "expected": "recomputed from answers",
+      "observed": "score=6 mask=0b111111",
+      "section": "6. Grading"
+    },
+    {
+      "name": "charlie: stored score and mask agree with the recorded answers",
+      "passed": true,
+      "expected": "recomputed from answers",
+      "observed": "score=2 mask=0b10100",
+      "section": "6. Grading"
+    },
+    {
+      "name": "delta: stored score and mask agree with the recorded answers",
+      "passed": true,
+      "expected": "recomputed from answers",
+      "observed": "score=0 mask=0b0",
+      "section": "6. Grading"
+    },
+    {
+      "name": "the published ranking equals the rule applied to the recorded scores",
+      "passed": true,
+      "expected": "['0x7c04cc2ca164d3d6a77ea3956a416e9f39811785', '0x103f1cf3bb1b59702849fac995658c8bcd188a41']",
+      "observed": "['0x7c04cc2ca164d3d6a77ea3956a416e9f39811785', '0x103f1cf3bb1b59702849fac995658c8bcd188a41']",
+      "section": "6. Grading"
+    },
+    {
+      "name": "a finalized contest cannot be finalized again: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "a finalized contest cannot be finalized again: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A settles by ranking the passing prompts",
+      "passed": true,
+      "expected": "awarded (or no prompt passed)",
+      "observed": "finalized awarded_to_best_passing_prompts",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "A: forfeits are exactly echo's and foxtrot's bonds",
+      "passed": true,
+      "expected": "600000000000000",
+      "observed": "600000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "A: the winner is the first of the recorded ranking",
+      "passed": true,
+      "expected": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "observed": "0x7c04cc2ca164d3d6a77ea3956a416e9f39811785",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "A: prize amounts follow the 70/30 rule on bounty plus forfeits",
+      "passed": true,
+      "expected": "3220000000000000 / 1380000000000000",
+      "observed": "3220000000000000 / 1380000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "A: among equal scores the shortest prompt ranks first",
+      "passed": true,
+      "expected": "106",
+      "observed": "106",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest A: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest B settles as audit_failed_suite_unsound",
+      "passed": true,
+      "expected": "audit_failed_suite_unsound",
+      "observed": "finalized audit_failed_suite_unsound",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest B: the revealed contestant is compensated",
+      "passed": true,
+      "expected": "400000000000000",
+      "observed": "400000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest B: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest C settles as funder_never_revealed_tests",
+      "passed": true,
+      "expected": "funder_never_revealed_tests",
+      "observed": "finalized funder_never_revealed_tests",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest C: the revealed contestant is compensated",
+      "passed": true,
+      "expected": "400000000000000",
+      "observed": "400000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "contest C: every entry's bond is released from escrow",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "funder's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "3200000000000000",
+      "observed": "3200000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "alpha's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "2380000000000000",
+      "observed": "2380000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "bravo's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "4220000000000000",
+      "observed": "4220000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "charlie's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "300000000000000",
+      "observed": "300000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "delta's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "300000000000000",
+      "observed": "300000000000000",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "echo's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "foxtrot's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "stranger's credit equals the independent settlement model",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "every wei handed over is credited: no locked funds remain",
+      "passed": true,
+      "expected": "credits +10400000000000000, locked +0",
+      "observed": "credits 10400000000000000, bounties 0, bonds 0",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "the contract holds at least what it owes",
+      "passed": true,
+      "expected": "True",
+      "observed": "True",
+      "section": "7. Settlement"
+    },
+    {
+      "name": "funder: opened three, revealed two, one unsound, one defaulted",
+      "passed": true,
+      "expected": "3 opened, 2 revealed, 1 unsound, 1 defaulted, A awarded/unawarded",
+      "observed": "{'bounty_escrowed_wei': 8000000000000000, 'bounty_paid_wei': 4800000000000000, 'contests_awarded': 1, 'contests_defaulted': 1, 'contests_opened': 3, 'contests_revealed': 2, 'contests_unsound': 1}",
+      "section": "8. Standing counters"
+    },
+    {
+      "name": "echo: committed once, never revealed, bond forfeited",
+      "passed": true,
+      "expected": "1 committed, 1 unrevealed, bond forfeited",
+      "observed": "{'bonds_forfeited_wei': 300000000000000, 'entries_committed': 1, 'entries_unrevealed': 1}",
+      "section": "8. Standing counters"
+    },
+    {
+      "name": "foxtrot: disqualified, bond forfeited",
+      "passed": true,
+      "expected": "1 disqualified, bond forfeited",
+      "observed": "{'bonds_forfeited_wei': 300000000000000, 'entries_committed': 1, 'entries_disqualified': 1, 'entries_revealed': 1}",
+      "section": "8. Standing counters"
+    },
+    {
+      "name": "alpha: two entries sealed and revealed, compensation received from B",
+      "passed": true,
+      "expected": "2 committed, 2 revealed, compensation from B",
+      "observed": "{'compensation_wei': 400000000000000, 'entries_committed': 2, 'entries_graded': 1, 'entries_passed': 1, 'entries_revealed': 2, 'entries_runner_up': 1, 'prizes_won_wei': 1380000000000000}",
+      "section": "8. Standing counters"
+    },
+    {
+      "name": "funder withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "funder received 3200000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 3200000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 3073694999999177 (net_fee 126305000000823)",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "funder ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "alpha withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "alpha received 2380000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 2380000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 2253694999999177 (net_fee 126305000000823)",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "alpha ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "bravo withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "bravo received 4220000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 4220000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 4093694999999177 (net_fee 126305000000823)",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "bravo ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "charlie withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "charlie received 300000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 300000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 173694999999177 (net_fee 126305000000823)",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "charlie ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "delta withdraw_credit succeeded",
+      "passed": true,
+      "expected": "FINISHED_WITH_RETURN",
+      "observed": "FINISHED_WITH_RETURN",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "delta received 300000000000000 wei net of the transaction fee",
+      "passed": true,
+      "expected": "gained = 300000000000000 - net_fee with 0 <= net_fee <= 10000000000000000",
+      "observed": "gained 173694999999177 (net_fee 126305000000823)",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "delta ledger credit cleared",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "echo has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "echo has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "foxtrot has nothing to withdraw: rejected",
+      "passed": true,
+      "expected": "FINISHED_WITH_ERROR (or refused at submission)",
+      "observed": "FINISHED_WITH_ERROR",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "foxtrot has nothing to withdraw: books unchanged",
+      "passed": true,
+      "expected": "unchanged",
+      "observed": "unchanged",
+      "section": "9. Native GEN withdrawals"
+    },
+    {
+      "name": "no liabilities remain from this run (change since run start)",
+      "passed": true,
+      "expected": "0",
+      "observed": "0",
+      "section": "9. Native GEN withdrawals"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "funder deposits the three bounties",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "deposit_credit",
+      "tx_hash": "0x90cef13263a17227fed3d5086e663e00a076259cd4877a123ccd519f72bc11ce",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x90cef13263a17227fed3d5086e663e00a076259cd4877a123ccd519f72bc11ce"
+    },
+    {
+      "label": "funder opens contest A",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "open_contest",
+      "tx_hash": "0x20df6abbebc3c7b86dbf28603e520d2be269fd243d03ef2817d86215627dabd1",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 44.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x20df6abbebc3c7b86dbf28603e520d2be269fd243d03ef2817d86215627dabd1"
+    },
+    {
+      "label": "funder opens contest B",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "open_contest",
+      "tx_hash": "0xc58a066030a35fc04bb08632067b8b60218871846b332ba18c807cbc86c9e6f6",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 65.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc58a066030a35fc04bb08632067b8b60218871846b332ba18c807cbc86c9e6f6"
+    },
+    {
+      "label": "funder opens contest C",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "open_contest",
+      "tx_hash": "0xf4c970b1751629efe9e3be452f9ab7e3a6727ac58c66c26e4ae6d508e14d7821",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf4c970b1751629efe9e3be452f9ab7e3a6727ac58c66c26e4ae6d508e14d7821"
+    },
+    {
+      "label": "an invalid pass percent is rejected",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "open_contest",
+      "tx_hash": "0x9f42751c35bfe404f01b38a8851384e0c99332841902a17dab951a631fbe69e6",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9f42751c35bfe404f01b38a8851384e0c99332841902a17dab951a631fbe69e6"
+    },
+    {
+      "label": "a duplicate contest id is rejected",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "open_contest",
+      "tx_hash": "0x4c23c899867c1c05591359e3b3afb4cb841e099ec4f6cdb7e0a40fc0cff1fe32",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 48.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x4c23c899867c1c05591359e3b3afb4cb841e099ec4f6cdb7e0a40fc0cff1fe32"
+    },
+    {
+      "label": "a contestant without credit cannot commit",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "commit_entry",
+      "tx_hash": "0xabc732ef1c8592dbc277ae3683aa37bde8297dc571d77e92b12863400588bac9",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 44.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xabc732ef1c8592dbc277ae3683aa37bde8297dc571d77e92b12863400588bac9"
+    },
+    {
+      "label": "the funder cannot enter their own contest",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "commit_entry",
+      "tx_hash": "0x760bb565dd14387e16ecea3ef5126c3a8c4328354bc0dc1fbe4d16f3374bfbe7",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x760bb565dd14387e16ecea3ef5126c3a8c4328354bc0dc1fbe4d16f3374bfbe7"
+    },
+    {
+      "label": "alpha deposits bond(s)",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "deposit_credit",
+      "tx_hash": "0x281b72be2acee14112c0e6782a96b7156a509d3495ce6161823b0b03613e08f0",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x281b72be2acee14112c0e6782a96b7156a509d3495ce6161823b0b03613e08f0"
+    },
+    {
+      "label": "alpha seals an entry in contest A",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "commit_entry",
+      "tx_hash": "0xd7b397ef6c33eca90d72bce69f4e8679d6dece992898f17d664972516f8c4bde",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd7b397ef6c33eca90d72bce69f4e8679d6dece992898f17d664972516f8c4bde"
+    },
+    {
+      "label": "alpha seals an entry in contest B",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "commit_entry",
+      "tx_hash": "0x6855a822abf029bf102232f0981d0111059ab493140d3582cadef9aafb284813",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x6855a822abf029bf102232f0981d0111059ab493140d3582cadef9aafb284813"
+    },
+    {
+      "label": "bravo deposits bond(s)",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "deposit_credit",
+      "tx_hash": "0xa9d4187ae90a04698ecceddb2d5a020dbf6c99f961079b580a89f5dcbe71b704",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xa9d4187ae90a04698ecceddb2d5a020dbf6c99f961079b580a89f5dcbe71b704"
+    },
+    {
+      "label": "bravo seals an entry in contest A",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "commit_entry",
+      "tx_hash": "0x9f8830286ee89f65edc78daad6298dc36d9b6d0134d8bc8a3b0aead4794cf6a5",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.1,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9f8830286ee89f65edc78daad6298dc36d9b6d0134d8bc8a3b0aead4794cf6a5"
+    },
+    {
+      "label": "bravo seals an entry in contest C",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "commit_entry",
+      "tx_hash": "0xea84d69df6c2bae9ce393d1e350a9ddeaaf9ace863c9067fc96887f19bc0aa4b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xea84d69df6c2bae9ce393d1e350a9ddeaaf9ace863c9067fc96887f19bc0aa4b"
+    },
+    {
+      "label": "charlie deposits bond(s)",
+      "account": "0xfcD6765E3B3C84d2Ac78503cE2D614F964ede6b7",
+      "function": "deposit_credit",
+      "tx_hash": "0x809ea09328c11965a1678dd74422d1d0ed286068b1b614bd8b5f2326b3a8e923",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 45.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x809ea09328c11965a1678dd74422d1d0ed286068b1b614bd8b5f2326b3a8e923"
+    },
+    {
+      "label": "charlie seals an entry in contest A",
+      "account": "0xfcD6765E3B3C84d2Ac78503cE2D614F964ede6b7",
+      "function": "commit_entry",
+      "tx_hash": "0x3c9f00ebf39d91c98ccd2ada7e93b4bd7066897f05342d20629c39b82645e002",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 44.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x3c9f00ebf39d91c98ccd2ada7e93b4bd7066897f05342d20629c39b82645e002"
+    },
+    {
+      "label": "delta deposits bond(s)",
+      "account": "0x1a8d7F226Dc0a093090C2136EAE2dAEF138e4Dc5",
+      "function": "deposit_credit",
+      "tx_hash": "0xd76edc65a5fdd3225d95b070430a480c7c4298e443439d0880adf57c8ef6744c",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd76edc65a5fdd3225d95b070430a480c7c4298e443439d0880adf57c8ef6744c"
+    },
+    {
+      "label": "delta seals an entry in contest A",
+      "account": "0x1a8d7F226Dc0a093090C2136EAE2dAEF138e4Dc5",
+      "function": "commit_entry",
+      "tx_hash": "0xb74dc3054d7e6e464ed48938a0742484b328159ba66e517a63c0f10837bb7c7b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xb74dc3054d7e6e464ed48938a0742484b328159ba66e517a63c0f10837bb7c7b"
+    },
+    {
+      "label": "echo deposits bond(s)",
+      "account": "0xE5735FCF42F71A3abC6bFc068CCA1A19121D3C9B",
+      "function": "deposit_credit",
+      "tx_hash": "0xbdb2ab9f33c35b3587a641d3c063af07ad67fbd943837650983a8f872948e674",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xbdb2ab9f33c35b3587a641d3c063af07ad67fbd943837650983a8f872948e674"
+    },
+    {
+      "label": "echo seals an entry in contest A",
+      "account": "0xE5735FCF42F71A3abC6bFc068CCA1A19121D3C9B",
+      "function": "commit_entry",
+      "tx_hash": "0x8981523e023c1cd030f7d11cbaab63e3afffb590c8e140b201c18ddd1873762d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 36.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8981523e023c1cd030f7d11cbaab63e3afffb590c8e140b201c18ddd1873762d"
+    },
+    {
+      "label": "foxtrot deposits bond(s)",
+      "account": "0x256413153A8583Ae360A853A2Dd578De1e3a6311",
+      "function": "deposit_credit",
+      "tx_hash": "0xca2ceec7aa996def17d1a58071dde44ce1b2ee273059b7fa7a3d59e5ea8c3eb9",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xca2ceec7aa996def17d1a58071dde44ce1b2ee273059b7fa7a3d59e5ea8c3eb9"
+    },
+    {
+      "label": "foxtrot seals an entry in contest A",
+      "account": "0x256413153A8583Ae360A853A2Dd578De1e3a6311",
+      "function": "commit_entry",
+      "tx_hash": "0x0ae57ccf47b8fd968963a22798cafd4977dfd49615014fc76779a72a8c619349",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x0ae57ccf47b8fd968963a22798cafd4977dfd49615014fc76779a72a8c619349"
+    },
+    {
+      "label": "a late commit is rejected",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "commit_entry",
+      "tx_hash": "0xadd04c6eb30ce8654c85ba029baa84624e4a7dbb8b1523a834e18a1ea2c327ab",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.5,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xadd04c6eb30ce8654c85ba029baa84624e4a7dbb8b1523a834e18a1ea2c327ab"
+    },
+    {
+      "label": "a stranger cannot reveal the funder's tests",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "reveal_tests",
+      "tx_hash": "0x094c3ffd75b6826ff383e49771c7b68c6073446fd4bcc362eb16df24eb61df7a",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 41.5,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x094c3ffd75b6826ff383e49771c7b68c6073446fd4bcc362eb16df24eb61df7a"
+    },
+    {
+      "label": "a tampered suite does not match its commitment",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "reveal_tests",
+      "tx_hash": "0x2332907ac91e0dc498066b0985589faeed0e9d48b408edb0ddf0490024ecd9a9",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x2332907ac91e0dc498066b0985589faeed0e9d48b408edb0ddf0490024ecd9a9"
+    },
+    {
+      "label": "a wrong salt does not open a sealed entry",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "reveal_entry",
+      "tx_hash": "0xc177504d007cd94a8b2bbe7992cc7b7552f9464ede2d3e810e1c5d755519408c",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.3,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc177504d007cd94a8b2bbe7992cc7b7552f9464ede2d3e810e1c5d755519408c"
+    },
+    {
+      "label": "funder reveals the hidden suite of contest A",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "reveal_tests",
+      "tx_hash": "0xa7eccbd43864642291b6e71b464097b92f2cca73cecbcf2c44e331509bcb3f63",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 41.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xa7eccbd43864642291b6e71b464097b92f2cca73cecbcf2c44e331509bcb3f63"
+    },
+    {
+      "label": "funder reveals the hidden suite of contest B",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "reveal_tests",
+      "tx_hash": "0x051a19c66858d90cc1e73866871c842e60ff362b4ea9c34a469213362c600d0e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 37.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x051a19c66858d90cc1e73866871c842e60ff362b4ea9c34a469213362c600d0e"
+    },
+    {
+      "label": "alpha reveals the prompt in contest A",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "reveal_entry",
+      "tx_hash": "0x79931d7a44fb1665ed6ce68a599b44046c22d63d8479d334337a360d0d9483e0",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 38.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x79931d7a44fb1665ed6ce68a599b44046c22d63d8479d334337a360d0d9483e0"
+    },
+    {
+      "label": "bravo reveals the prompt in contest A",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "reveal_entry",
+      "tx_hash": "0x0b0d763cef2a50a70576c3f09ee14c816f5fbc658a108301aa3b8f42fc30f484",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x0b0d763cef2a50a70576c3f09ee14c816f5fbc658a108301aa3b8f42fc30f484"
+    },
+    {
+      "label": "charlie reveals the prompt in contest A",
+      "account": "0xfcD6765E3B3C84d2Ac78503cE2D614F964ede6b7",
+      "function": "reveal_entry",
+      "tx_hash": "0xeb8fe976b9c76415855a6404e29e7f8ff4321e7273f5b58d113a2eca59198f96",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xeb8fe976b9c76415855a6404e29e7f8ff4321e7273f5b58d113a2eca59198f96"
+    },
+    {
+      "label": "delta reveals the prompt in contest A",
+      "account": "0x1a8d7F226Dc0a093090C2136EAE2dAEF138e4Dc5",
+      "function": "reveal_entry",
+      "tx_hash": "0xe9a6e13ee58753a804019b5d12da237e6aa7517cc4ea9236ef0e4d7f12634df5",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xe9a6e13ee58753a804019b5d12da237e6aa7517cc4ea9236ef0e4d7f12634df5"
+    },
+    {
+      "label": "foxtrot reveals the prompt in contest A",
+      "account": "0x256413153A8583Ae360A853A2Dd578De1e3a6311",
+      "function": "reveal_entry",
+      "tx_hash": "0xd553e4fa688a37bfee9f659cd9000157664f20b89626e982df8dbd652e8cf38a",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 46.9,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd553e4fa688a37bfee9f659cd9000157664f20b89626e982df8dbd652e8cf38a"
+    },
+    {
+      "label": "alpha reveals the prompt in contest B",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "reveal_entry",
+      "tx_hash": "0xd3567146a9ad7abb06cc968142f6e3e2ca8071364c756bc81ca63a81e0e89de5",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.7,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd3567146a9ad7abb06cc968142f6e3e2ca8071364c756bc81ca63a81e0e89de5"
+    },
+    {
+      "label": "bravo reveals the prompt in contest C",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "reveal_entry",
+      "tx_hash": "0x29561ea8c4b9089d802c4c2db280fda985417df61ff9b41e170de6e793177d5e",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 35.6,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x29561ea8c4b9089d802c4c2db280fda985417df61ff9b41e170de6e793177d5e"
+    },
+    {
+      "label": "grading before the audit is rejected",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "grade_entry",
+      "tx_hash": "0x8c9c160be8a518ac7483d91f498eb0d07336754b12fadad60c4c425d4b932f72",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.1,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x8c9c160be8a518ac7483d91f498eb0d07336754b12fadad60c4c425d4b932f72"
+    },
+    {
+      "label": "a stranger cannot audit",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "verify_tests",
+      "tx_hash": "0xdcdd79f14c8c1960c4300851bf866940ddd9f924370768dc4cab46d79cd0f393",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xdcdd79f14c8c1960c4300851bf866940ddd9f924370768dc4cab46d79cd0f393"
+    },
+    {
+      "label": "a contestant who never revealed cannot audit",
+      "account": "0xE5735FCF42F71A3abC6bFc068CCA1A19121D3C9B",
+      "function": "verify_tests",
+      "tx_hash": "0xc0d9872bbcd4eddd174681603d6ed3bb54c99d965f72dc0347be19989fcbdb27",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 44.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc0d9872bbcd4eddd174681603d6ed3bb54c99d965f72dc0347be19989fcbdb27"
+    },
+    {
+      "label": "a suite that was never revealed cannot be audited",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "verify_tests",
+      "tx_hash": "0x7b56ff5f8afe6a6d973c6e4b65adc9aec77c7eb294717cf00b13dcbc26657a68",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 37.6,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7b56ff5f8afe6a6d973c6e4b65adc9aec77c7eb294717cf00b13dcbc26657a68"
+    },
+    {
+      "label": "alpha audits the suite of contest A (attempt 1)",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "verify_tests",
+      "tx_hash": "0x7800f91b559ab2014480600d86389be0c33dc1c3bbb65719f5a865486445cb67",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 51.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7800f91b559ab2014480600d86389be0c33dc1c3bbb65719f5a865486445cb67"
+    },
+    {
+      "label": "alpha audits the suite of contest B (attempt 1)",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "verify_tests",
+      "tx_hash": "0x38db1b216c6d2f6f445aaea7cb2b1b50300173e91704b25b01ae2f0526c30d5b",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 60.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x38db1b216c6d2f6f445aaea7cb2b1b50300173e91704b25b01ae2f0526c30d5b"
+    },
+    {
+      "label": "a second audit of A is rejected",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "verify_tests",
+      "tx_hash": "0xd7a6a34991ba30ea9a9dac7a425f753ab8ca2fc1f64cf23ecc4abef4bd242dc0",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 44.8,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd7a6a34991ba30ea9a9dac7a425f753ab8ca2fc1f64cf23ecc4abef4bd242dc0"
+    },
+    {
+      "label": "alpha has the prompt graded (attempt 1)",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "grade_entry",
+      "tx_hash": "0x24089c35e778ab49764e757cfa89046998f41a6f0efcae0e208eeb003d7f0ba2",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 58.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x24089c35e778ab49764e757cfa89046998f41a6f0efcae0e208eeb003d7f0ba2"
+    },
+    {
+      "label": "bravo has the prompt graded (attempt 1)",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "grade_entry",
+      "tx_hash": "0xbc9d183ef024a6d378becca3a0e11d2ba1324901169c1a2ed4b0267f5f1cd163",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 53.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xbc9d183ef024a6d378becca3a0e11d2ba1324901169c1a2ed4b0267f5f1cd163"
+    },
+    {
+      "label": "charlie has the prompt graded (attempt 1)",
+      "account": "0xfcD6765E3B3C84d2Ac78503cE2D614F964ede6b7",
+      "function": "grade_entry",
+      "tx_hash": "0xd6ef117c58123c60f3db707fa5fb9ad7f56ece5a25c1d7700ba4e7a7a61e4ebc",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 53.5,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd6ef117c58123c60f3db707fa5fb9ad7f56ece5a25c1d7700ba4e7a7a61e4ebc"
+    },
+    {
+      "label": "delta has the prompt graded (attempt 1)",
+      "account": "0x1a8d7F226Dc0a093090C2136EAE2dAEF138e4Dc5",
+      "function": "grade_entry",
+      "tx_hash": "0x2be0b0c5dd649cc1f62e72489fd2833ce7ae5f64e715d79431915324fb0d7175",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 83.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x2be0b0c5dd649cc1f62e72489fd2833ce7ae5f64e715d79431915324fb0d7175"
+    },
+    {
+      "label": "foxtrot has the prompt graded (attempt 1)",
+      "account": "0x256413153A8583Ae360A853A2Dd578De1e3a6311",
+      "function": "grade_entry",
+      "tx_hash": "0x5e9ca5c41e37737725e36a17df9314e824501b4cfde41addad12010d75f218e8",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 44.0,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x5e9ca5c41e37737725e36a17df9314e824501b4cfde41addad12010d75f218e8"
+    },
+    {
+      "label": "the funder cannot spend a contestant's grading budget",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "grade_entry",
+      "tx_hash": "0x2c977e6efc15a332359ef0ac3ecdcf50cb615b77b02e782b91f6e44e94c6ff15",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 44.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x2c977e6efc15a332359ef0ac3ecdcf50cb615b77b02e782b91f6e44e94c6ff15"
+    },
+    {
+      "label": "a graded entry is not graded again",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "grade_entry",
+      "tx_hash": "0x93043351d59f618edce7a4018e862a9631edc130f502e216090d7ae58e726fdd",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.7,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x93043351d59f618edce7a4018e862a9631edc130f502e216090d7ae58e726fdd"
+    },
+    {
+      "label": "an entry that never revealed cannot be graded",
+      "account": "0xE5735FCF42F71A3abC6bFc068CCA1A19121D3C9B",
+      "function": "grade_entry",
+      "tx_hash": "0x9953705419f41c7c45b507ac635b5ce3f81e46412d1ab1624e8eba372cac4ca6",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 43.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x9953705419f41c7c45b507ac635b5ce3f81e46412d1ab1624e8eba372cac4ca6"
+    },
+    {
+      "label": "a stranger finalizes contest A",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "finalize_contest",
+      "tx_hash": "0x6e87b32057dcbd41a515b44c5bc52a3c7d1be1080c46bb6777d9f33e2f16c4d1",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 40.2,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x6e87b32057dcbd41a515b44c5bc52a3c7d1be1080c46bb6777d9f33e2f16c4d1"
+    },
+    {
+      "label": "a stranger finalizes contest B",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "finalize_contest",
+      "tx_hash": "0x7e2c82d575d54e60eb433c87a83f067146ca228811d739883beca7e68341e304",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x7e2c82d575d54e60eb433c87a83f067146ca228811d739883beca7e68341e304"
+    },
+    {
+      "label": "a stranger finalizes contest C",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "finalize_contest",
+      "tx_hash": "0xebf25fddd3433135351111d14c96b9d6fb4285a360c23e192dc10abd248566f2",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 39.3,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xebf25fddd3433135351111d14c96b9d6fb4285a360c23e192dc10abd248566f2"
+    },
+    {
+      "label": "a finalized contest cannot be finalized again",
+      "account": "0x4b4c0B6eaD7dB1c2b6eCE2Fc9FB1823d929615bB",
+      "function": "finalize_contest",
+      "tx_hash": "0x5718b81f9ae26a783cbcae5ff95ccf9ff16c62ef080d58b69b97df5d64212d68",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 42.5,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x5718b81f9ae26a783cbcae5ff95ccf9ff16c62ef080d58b69b97df5d64212d68"
+    },
+    {
+      "label": "funder withdraws credit",
+      "account": "0x06AaB7A80B56a6f0Ceee0083614E4bA3978329b4",
+      "function": "withdraw_credit",
+      "tx_hash": "0x81cf37100319105f096025687f5a44986a17bdab6cb523b151477545cce3e826",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 48.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x81cf37100319105f096025687f5a44986a17bdab6cb523b151477545cce3e826"
+    },
+    {
+      "label": "alpha withdraws credit",
+      "account": "0x103F1CF3BB1B59702849FaC995658c8bcD188A41",
+      "function": "withdraw_credit",
+      "tx_hash": "0x38b964b8cc9e2707dd1312f216cef5d7019fcadbade3b8e97ace3d01446f2bda",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x38b964b8cc9e2707dd1312f216cef5d7019fcadbade3b8e97ace3d01446f2bda"
+    },
+    {
+      "label": "bravo withdraws credit",
+      "account": "0x7c04cC2Ca164D3D6A77Ea3956a416e9F39811785",
+      "function": "withdraw_credit",
+      "tx_hash": "0xf3a09df2228193f6f0f623840001135d4e8d863c58821c58c6d03b40ab2d3390",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 42.8,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xf3a09df2228193f6f0f623840001135d4e8d863c58821c58c6d03b40ab2d3390"
+    },
+    {
+      "label": "charlie withdraws credit",
+      "account": "0xfcD6765E3B3C84d2Ac78503cE2D614F964ede6b7",
+      "function": "withdraw_credit",
+      "tx_hash": "0x0ace0cbc66561029645c85494d775f23722e0fc4f72e9e7dccba833d3a10524d",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 43.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0x0ace0cbc66561029645c85494d775f23722e0fc4f72e9e7dccba833d3a10524d"
+    },
+    {
+      "label": "delta withdraws credit",
+      "account": "0x1a8d7F226Dc0a093090C2136EAE2dAEF138e4Dc5",
+      "function": "withdraw_credit",
+      "tx_hash": "0xc1f27f79e5fc6936215e86ce6a95abfa57f14f39198d3d21a8d9b711c4eedaae",
+      "status": "",
+      "result": "FINISHED_WITH_RETURN",
+      "seconds": 47.4,
+      "expected": "success",
+      "note": "consensus=MAJORITY_AGREE; leader=SUCCESS, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xc1f27f79e5fc6936215e86ce6a95abfa57f14f39198d3d21a8d9b711c4eedaae"
+    },
+    {
+      "label": "echo has nothing to withdraw",
+      "account": "0xE5735FCF42F71A3abC6bFc068CCA1A19121D3C9B",
+      "function": "withdraw_credit",
+      "tx_hash": "0xd51b8c6a098ea1c53b320929f61b951a2dcd00952aeac87f245368cb326325bd",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 44.9,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xd51b8c6a098ea1c53b320929f61b951a2dcd00952aeac87f245368cb326325bd"
+    },
+    {
+      "label": "foxtrot has nothing to withdraw",
+      "account": "0x256413153A8583Ae360A853A2Dd578De1e3a6311",
+      "function": "withdraw_credit",
+      "tx_hash": "0xfaa1bfb7df715a1336e15fc904e2e416be3c54217af8f3aae9a359039c0ec120",
+      "status": "",
+      "result": "FINISHED_WITH_ERROR",
+      "seconds": 39.2,
+      "expected": "revert",
+      "note": "consensus=MAJORITY_AGREE; leader=ERROR, top=-",
+      "link": "https://explorer-studio.genlayer.com/tx/0xfaa1bfb7df715a1336e15fc904e2e416be3c54217af8f3aae9a359039c0ec120"
+    }
+  ],
+  "sections": {
+    "9. Native GEN withdrawals": {
+      "accounting": {
+        "accounted_liabilities": 0,
+        "balance_shortfall": 0,
+        "contract_balance": 0,
+        "solvent": true,
+        "total_credits": 0,
+        "total_locked_bonds": 0,
+        "total_locked_bounties": 0,
+        "unallocated_balance": 0
+      }
+    },
+    "findings": {
+      "audit": {
+        "A": {
+          "status": "sound",
+          "score": 6,
+          "calls": 1,
+          "reason": ""
+        },
+        "B": {
+          "status": "failed",
+          "score": 0,
+          "calls": 1,
+          "reason": ""
+        }
+      },
+      "entries": {
+        "alpha": {
+          "status": "graded",
+          "score": 6,
+          "mask": 63,
+          "prompt_len": 466,
+          "answers": "t2|t3|t1|t3|t1|t2",
+          "calls": 1,
+          "reason": ""
+        },
+        "bravo": {
+          "status": "graded",
+          "score": 6,
+          "mask": 63,
+          "prompt_len": 106,
+          "answers": "t2|t3|t1|t3|t1|t2",
+          "calls": 1,
+          "reason": ""
+        },
+        "charlie": {
+          "status": "graded",
+          "score": 2,
+          "mask": 20,
+          "prompt_len": 28,
+          "answers": "t1|t1|t1|t1|t1|t1",
+          "calls": 1,
+          "reason": ""
+        },
+        "delta": {
+          "status": "graded",
+          "score": 0,
+          "mask": 0,
+          "prompt_len": 195,
+          "answers": "t1|t2|t3|t2|t3|t1",
+          "calls": 1,
+          "reason": ""
+        },
+        "foxtrot": {
+          "status": "disqualified",
+          "score": 0,
+          "mask": 0,
+          "prompt_len": 141,
+          "answers": "",
+          "calls": 0,
+          "reason": "prompt_contains_test_item"
+        }
+      },
+      "settlement": {
+        "A": {
+          "settlement": "awarded_to_best_passing_prompts",
+          "first": "0x7c04cc2ca164d3d6a77ea3956a416e9f39811785",
+          "second": "0x103f1cf3bb1b59702849fac995658c8bcd188a41",
+          "first_prize_wei": 3220000000000000,
+          "second_prize_wei": 1380000000000000,
+          "forfeited_wei": 600000000000000,
+          "compensation_wei": 0,
+          "returned_wei": 0
+        },
+        "B": {
+          "settlement": "audit_failed_suite_unsound",
+          "first": "",
+          "second": "",
+          "first_prize_wei": 0,
+          "second_prize_wei": 0,
+          "forfeited_wei": 0,
+          "compensation_wei": 400000000000000,
+          "returned_wei": 1600000000000000
+        },
+        "C": {
+          "settlement": "funder_never_revealed_tests",
+          "first": "",
+          "second": "",
+          "first_prize_wei": 0,
+          "second_prize_wei": 0,
+          "forfeited_wei": 0,
+          "compensation_wei": 400000000000000,
+          "returned_wei": 1600000000000000
+        }
+      }
+    }
+  }
+}

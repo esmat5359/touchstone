@@ -1,0 +1,42 @@
+{
+  "started": "2026-12-03T10:20:41Z",
+  "finished": "2026-12-03T10:20:47Z",
+  "contract": "0x89d6D603D73B60bd63eb257c49F9Ca2f6ADD978E",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.41",
+    "network": "studionet",
+    "contract_sha256": "87698b7bf46949e093d164fb30c83c6ac16134d3a66ac611493cd9cd3d0f457a",
+    "genlayer-py": "0.19.0",
+    "genlayer-test": "0.30.0",
+    "contract_version": "1.0.0"
+  },
+  "passed": 3,
+  "failed": 0,
+  "fatal": "",
+  "checks": [
+    {
+      "name": "contract answers get_info as Touchstone",
+      "passed": true,
+      "expected": "Touchstone",
+      "observed": "Touchstone",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "contract is v1.x with every feature this run exercises",
+      "passed": true,
+      "expected": "1.x with ['sealed_prompts', 'llm_ground_truth_audit', 'llm_prompt_execution', 'bounded_distance_consensus', 'preview_prompt']",
+      "observed": "1.0.0 with ['sealed_prompts', 'hidden_test_suite', 'llm_ground_truth_audit', 'llm_prompt_execution', 'bounded_distance_consensus', 'hash_bound_fences', 'leak_check', 'standing', 'preview_prompt']",
+      "section": "0. Preflight"
+    },
+    {
+      "name": "the read API answers (index, count, standing)",
+      "passed": true,
+      "expected": "list_contests / get_contest_count / get_standing",
+      "observed": "answered",
+      "section": "0. Preflight"
+    }
+  ],
+  "transactions": [],
+  "sections": {}
+}
