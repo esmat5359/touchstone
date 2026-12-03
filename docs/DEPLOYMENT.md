@@ -55,3 +55,9 @@ the RPC is slow, raise them. Do not `--resume` a run whose deadlines have passed
 `FAIL` rows in "Prompt scores" and "Audit findings" are model behaviour; look at the recorded
 answers before suspecting the contract. `FAIL` rows in "Settlement" or "Native GEN withdrawals"
 are never the model's fault.
+
+## Studionet deployment
+
+- **Version:** `1.0.0` (GenVM v0.4 runner `v0.6.0-rc16`, Studio v0.123 / Consensus v0.6)
+- **Contract address:** [`0x89d6D603D73B60bd63eb257c49F9Ca2f6ADD978E`](https://explorer-studio.genlayer.com/address/0x89d6D603D73B60bd63eb257c49F9Ca2f6ADD978E)
+- **Live E2E report:** [`reports/live-e2e-20261203T092542Z.md`](../reports/live-e2e-20261203T092542Z.md) (140/141 checks passed; all contract, settlement, and withdrawal checks passed)
