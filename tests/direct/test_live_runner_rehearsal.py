@@ -101,7 +101,7 @@ def script_the_model(vm):
     vm.mock_llm(r"(?s)independent auditor", json.dumps({"answers": expected}))
     vm.mock_llm(r"(?s)execution engine.*You route customer support messages",
                 json.dumps({"answers": expected}))
-    vm.mock_llm(r"(?s)execution engine.*Queues: t1 billing",
+    vm.mock_llm(r"(?s)execution engine.*Queues: t1 pricing",
                 json.dumps({"answers": expected}))
     vm.mock_llm(r"(?s)execution engine.*Answer t1 for every message",
                 json.dumps({"answers": ["t1"] * 6}))
