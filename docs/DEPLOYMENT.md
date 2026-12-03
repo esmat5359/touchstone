@@ -60,4 +60,4 @@ are never the model's fault.
 
 - **Version:** `1.0.0` (GenVM v0.4 runner `v0.6.0-rc16`, Studio v0.123 / Consensus v0.6)
 - **Contract address:** [`0x89d6D603D73B60bd63eb257c49F9Ca2f6ADD978E`](https://explorer-studio.genlayer.com/address/0x89d6D603D73B60bd63eb257c49F9Ca2f6ADD978E)
-- **Live E2E report:** [`reports/live-e2e-20261203T092542Z.md`](../reports/live-e2e-20261203T092542Z.md) (140/141 checks passed; all contract, settlement, and withdrawal checks passed)
+- **Live E2E report:** [`reports/live-e2e-20261203T111713Z.md`](../reports/live-e2e-20261203T111713Z.md) (141/141 checks passed)
